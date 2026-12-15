@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <b>SCI 120 / Web studio</b>
+    <nav aria-label="On this page">
+      <a href="#guide">Instructions</a>
+      <a href="#tool">Converter</a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div>
+        <!-- TODO 1: Replace the heading and paragraph. Edit the title above, too. -->
+        <h1>Celsius to Fahrenheit Converter</h1>
+<p>This website helps students and travelers easily convert temperatures from Celsius to Fahrenheit.</p>
+      </div>
+      <div class="example">
+        <b>script.js</b>
+        <pre><span>// Conversion rule</span>
+const f = c * 1.8 + 32;
+
+<span>// Example: 20 °C = 68 °F</span></pre>
+      </div>
+    </div>
+    <div class="columns">
+      <section id="guide">
+        <h2>How to use this tool</h2>
+        <ul>
+          <!-- TODO 2: Replace this line with three list items. -->
+          <li>Enter a Celsius temperature between -100 and 100.</li>
+<li>Click the Convert button to calculate the temperature in Fahrenheit.</li>
+<li>For example, 25 °C is equal to 77 °F.</li>
+        </ul>
+        <!-- TODO 3: Replace the paragraph with a link to NIST. -->
+        <a href="https://www.nist.gov/pml/owm/si-units-temperature">
+Learn more about temperature conversion at NIST
+</a>
+      </section>
+      <section id="tool">
+        <h2>Temperature converter</h2>
+        <label for="celsius">Celsius (−100 to 100 °C)</label>
+        <input id="celsius" type="number" min="-100" max="100" step="any" value="20">
+        <button id="convert" type="button">Convert</button>
+        <p id="result" role="status">Enter a number and select Convert.</p>
+      </section>
+    </div>
+  </main>
+  <footer>SCI 120 / Student project</footer>
+</body>
+</html>

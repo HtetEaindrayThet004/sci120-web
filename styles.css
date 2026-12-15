@@ -1,0 +1,51 @@
+/* Change the accent to #284f9e or another dark, readable color. */
+:root {
+  --accent: #284f9e;
+  --ink: #142d40;
+  --muted: #415b6c;
+  --rule: #cedce2;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f7f8; color: var(--ink);
+  font: 1.04rem/1.55 system-ui, sans-serif; }
+header, main, footer { width: min(990px, 91%); margin: auto; }
+header, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.1rem; }
+header { justify-content: space-between; padding: 1.3rem 0; }
+header b { letter-spacing: .04em; }
+a { color: var(--accent); text-underline-offset: .22em; font-weight: 600; }
+h1, h2 { line-height: 1.12; letter-spacing: -.035em; margin: 0; }
+h1 { font-size: clamp(2rem, 4vw, 3.1rem); max-width: 19ch; }
+h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+p { margin: .7rem 0; }
+.hero, section { border-radius: 14px; padding: clamp(1.1rem, 3vw, 2rem); }
+.hero { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center;
+  gap: 2rem; background: #132e43; color: #fff; }
+.hero p { color: #d6e6ef; max-width: 49ch; margin: 1rem 0 0; }
+.example { background: #091e30; border: 1px solid #527084; border-radius: 10px;
+  overflow: hidden; min-width: 0; }
+.example b { display: block; font: 600 .85rem system-ui,sans-serif;
+  color: #cce0e8; padding: .6rem 1rem; border-bottom: 1px solid #3b5767; }
+.example pre { font: 1rem/1.68 Consolas, monospace; margin: 1rem; color: #ffcc9d;
+  white-space: pre-wrap; overflow-wrap: anywhere; }
+.example span { color: #8ce5d3; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+section { background: #fff; border: 1px solid var(--rule); min-width: 0; }
+ul { padding-left: 1.2rem; }
+li { margin-bottom: .65rem; }
+li::marker { color: var(--accent); }
+label { display: block; font-weight: 600; }
+input, button { font: inherit; width: 100%; border-radius: 7px;
+  padding: .6rem .75rem; margin-top: .7rem; }
+input { background: white; color: var(--ink); border: 1px solid #6b8493; }
+button { background: var(--accent); color: white; border: 0; cursor: pointer;
+  font-weight: 700; }
+button:hover { filter: brightness(.86); }
+:focus-visible { outline: 3px solid #b95915; outline-offset: 3px; }
+#result { padding: .7rem .8rem; background: #edf4f7; border-radius: 7px;
+  font-weight: 600; margin: .9rem 0 0; overflow-wrap: anywhere; }
+footer { padding: 1.1rem 0 2rem; color: var(--muted); font-size: .95rem; }
+@media (max-width: 740px) {
+  .hero, .columns { grid-template-columns: 1fr; gap: 1rem; }
+  header { gap: .5rem; }
+  nav { font-size: .95rem; }
+}
